@@ -30,6 +30,7 @@ h3 { font-size: 15px; margin: 0 0 8px; }
 .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; }
 .card.overall { border-color: var(--acc); }
+.card.not-counted { opacity: .6; border-style: dashed; }
 .kv { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; font-size: 14px; }
 .kv .k { color: var(--muted); }
 .kv .v { text-align: right; font-variant-numeric: tabular-nums; }
