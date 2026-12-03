@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Copernix batch costing</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<section id="unlock">
+  <form id="unlock-form" class="card unlock-card">
+    <h1>Copernix batch costing</h1>
+    <p class="muted">Enter the PIN to open the data.</p>
+    <input name="pin" type="password" autocomplete="current-password" autofocus required aria-label="PIN or passphrase">
+    <button type="submit" class="primary" disabled>Unlock</button>
+    <p id="unlock-msg" class="err" role="alert"></p>
+    <p class="note">The data is encrypted with this PIN and the encrypted file is public. A short numeric PIN can be guessed offline by a fast computer, so a longer passphrase is safer (change it under Data).</p>
+  </form>
+</section>
+<div id="app" hidden>
+  <header class="top">
+    <strong class="brand">Copernix costing</strong>
+    <nav id="nav"></nav>
+    <div id="sync" class="row"></div>
+  </header>
+  <main id="main"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
